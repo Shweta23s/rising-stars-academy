@@ -1,0 +1,6 @@
+{
+  "name": "Rising Stars Academy",
+  "description": "Nurturing Young Minds for a Brighter Future — Online Tutoring Platform for Grades 1–10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
